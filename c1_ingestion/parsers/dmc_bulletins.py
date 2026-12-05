@@ -145,12 +145,28 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
 
-    folders = sorted(os.path.dirname(p) for p in glob.glob(os.path.join(a.raw, "**", "doc.json"), recursive=True))
+    raw = os.path.abspath(a.raw)
+    folders = sorted(os.path.dirname(p) for p in glob.glob(os.path.join(raw, "**", "doc.json"), recursive=True))
+    print(f"Looking in: {raw}")
+    print(f"Found {len(folders)} bulletin folders (expected 1188)")
+    if not folders:
+        raise SystemExit(
+            "No bulletins found. Unzip 4a_dmc_bulletins_text_json_raw.zip so that this path exists:\n"
+            f"  {os.path.join(raw, 'data', 'lk_dmc_river_water_level_and_flood_warnings', '2020s')}")
+
     all_rows, reports = [], []
     for f in folders:
-        rows, rep = parse_doc(f)
+        try:
+            rows, rep = parse_doc(f)
+        except Exception as err:                    # one bad file must not stop the whole run
+            rows, rep = [], {"doc_id": os.path.basename(f), "rows": 0, "result": f"error: {err}"}
         all_rows += rows
         reports.append(rep)
+
+    if not all_rows:
+        pd.DataFrame(reports).to_csv(os.path.join(a.out, "dmc_parse_report.csv"), index=False)
+        raise SystemExit("Bulletins were found but no table rows were read. "
+                         f"See {os.path.join(a.out, 'dmc_parse_report.csv')} and send it to the team.")
 
     rows = pd.DataFrame(all_rows).sort_values(["issued_at", "station"])
     rows.to_csv(os.path.join(a.out, "dmc_bulletin_rows.csv"), index=False)
