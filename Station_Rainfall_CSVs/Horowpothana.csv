@@ -793,3 +793,6 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1580693,Yan Oya,Horowpothana,3.54,0.0,2026-12-05 20:19:00.465,6.0,7.5,10.5
 1580722,Yan Oya,Horowpothana,3.82,2.2,2026-12-05 21:06:27.382,6.0,7.5,10.5
 1580765,Yan Oya,Horowpothana,3.92,0.8,2026-12-05 22:17:23.482,6.0,7.5,10.5
+1580800,Yan Oya,Horowpothana,3.97,0.0,2026-12-05 23:09:32.732,6.0,7.5,10.5
+1580886,Yan Oya,Horowpothana,4.05,3.0,2026-12-06 02:03:25.310,6.0,7.5,10.5
+1580910,Yan Oya,Horowpothana,4.12,6.8,2026-12-06 03:01:16.717,6.0,7.5,10.5
