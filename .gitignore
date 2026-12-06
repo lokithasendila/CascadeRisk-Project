@@ -23,4 +23,5 @@ Station_Rainfall_CSVs/
 .vscode/
 .idea/
 .DS_Store
-Thumbs.db
+Thumbs.dbimerg/
+*.nc4
