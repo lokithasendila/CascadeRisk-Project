@@ -39,7 +39,8 @@ def main():
     sd = pd.read_csv(os.path.join(inter, "station_districts.csv"))
     g = pd.read_csv(os.path.join(clean, "gauge_history.csv"), parse_dates=["observation_time"],
                     usecols=["station", "observation_time", "water_level_m", "flood_status", "quality_flag",
-                             "major_flood_level_m"])
+                             "major_flood_level_m"],
+                    low_memory=False)   # read in one go: avoids a pandas error on mixed column types
     g = g[g["quality_flag"].isna() & g["flood_status"].notna()]
     first_data = g["observation_time"].min()
 

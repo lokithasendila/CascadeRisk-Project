@@ -20,6 +20,10 @@ Rules
   - Flood thresholds come from each reading (alertpull / minorpull / majorpull, or the DMC table),
     because the station layer's thresholds are rounded or out of date. Station layer = last resort.
   - Feet stations (Unit = ft, e.g. Nagalagam Street) are converted to metres. DMC is already in metres.
+  - Double entries: two gauge readings of one station less than 10 minutes apart are the same reading
+    entered twice (or corrected); only the later one is kept.
+  - Thresholds printed out of order (e.g. major 0.42 m below alert 5.0 m in a DMC bulletin) are replaced
+    by the station's most common thresholds.
   - Rainfall above 250 mm in one hour is an entry error and is set to empty.
   - Quality flag per reading:
       impossible  level above 50 m or below -10 m (typing error, e.g. 111.3 for 11.13) -> level set to empty
@@ -41,6 +45,8 @@ FT_TO_M = 0.3048
 DMC_MATCH_WINDOW = pd.Timedelta(minutes=30)
 MAX_RAIN_MM_PER_HOUR = 250
 GAP_HOURS = 2.0
+DOUBLE_ENTRY_WINDOW = pd.Timedelta(minutes=10)
+FLAT_HOURS = 72        # level unchanged this long (hourly sources) is reported as a possibly stuck gauge
 IMPOSSIBLE_HIGH_M, IMPOSSIBLE_LOW_M = 50.0, -10.0
 SPIKE_WINDOW, SPIKE_DEV_M, SPIKE_MIN_POINTS = "12h", 1.5, 5
 THRESHOLDS = ["alert_level_m", "minor_flood_level_m", "major_flood_level_m"]
@@ -91,7 +97,14 @@ def prepare_gauges(live, history, stations, log):
     bad_rain = df["rain_fall"] > MAX_RAIN_MM_PER_HOUR
     log.append(f"rainfall: {int(bad_rain.sum())} impossible values (> {MAX_RAIN_MM_PER_HOUR} mm/h) set to empty")
     df["rainfall_mm"] = df["rain_fall"].where(~bad_rain)
-    return df[["station", "observation_time", "water_level_m", "rainfall_mm", *THRESHOLDS, "source", "objectid"]]
+    df = df[["station", "observation_time", "water_level_m", "rainfall_mm", *THRESHOLDS, "source", "objectid"]]
+
+    df = df.sort_values(["station", "observation_time", "objectid"]).reset_index(drop=True)
+    gap_to_next = df.groupby("station")["observation_time"].shift(-1) - df["observation_time"]
+    double = gap_to_next < DOUBLE_ENTRY_WINDOW            # a later entry follows within 10 minutes
+    log.append(f"double entries: {int(double.sum())} readings had a second entry within 10 minutes; "
+               f"the later entry was kept")
+    return df[~double].reset_index(drop=True)
 
 
 def prepare_dmc(path, gauges, log):
@@ -126,6 +139,14 @@ def fill_thresholds(df, stations, log):
     df[THRESHOLDS] = df.groupby("station")[THRESHOLDS].transform(lambda s: s.ffill().bfill())
     for col in THRESHOLDS:                                   # last resort: station layer
         df[col] = df[col].fillna(df["station"].map(stations[col + "_layer"]))
+
+    wrong = (df["alert_level_m"] > df["minor_flood_level_m"]) | (df["minor_flood_level_m"] > df["major_flood_level_m"])
+    if wrong.any():
+        usual = df[~wrong].groupby("station")[THRESHOLDS].agg(lambda s: s.mode().iloc[0] if s.notna().any() else None)
+        for col in THRESHOLDS:
+            df.loc[wrong, col] = df.loc[wrong, "station"].map(usual[col])
+        log.append(f"thresholds: {int(wrong.sum())} readings had thresholds out of order "
+                   f"({', '.join(sorted(df.loc[wrong, 'station'].unique()))}); replaced by the station's usual values")
     log.append(f"thresholds: {missing_before} readings had none; filled from the same station's "
                f"neighbouring readings, then the station layer. Still missing: {int(df['alert_level_m'].isna().sum())}")
     return df
@@ -178,6 +199,12 @@ def gap_report(df):
         else:
             hourly_cov = 0.0
         early = d[t < h_start]
+        hv = hourly.dropna(subset=["water_level_m"])
+        run_id = (hv["water_level_m"] != hv["water_level_m"].shift()).cumsum()
+        runs = hv.groupby(run_id)["observation_time"].agg(["min", "max", "size"])
+        runs["h"] = (runs["max"] - runs["min"]).dt.total_seconds() / 3600
+        flat = runs.loc[runs["h"].idxmax()] if len(runs) else None
+        flat_h = round(float(flat["h"]), 1) if flat is not None else 0.0
         zero_pct = round(100 * (d["water_level_m"] == 0).mean(), 1)
         neg_pct = round(100 * (d["water_level_m"] < 0).mean(), 1)
         night = int(((diff_h >= 11) & (diff_h <= 14)).sum())
@@ -195,6 +222,8 @@ def gap_report(df):
                 notes.append("missing flood thresholds")
             if neg_pct > 50:
                 notes.append("gauge zero below datum (normalise per station)")
+            if flat_h >= FLAT_HOURS:
+                notes.append(f"level unchanged for {flat_h / 24:.0f} days from {flat['min']:%Y-%m-%d} (gauge may be stuck)")
             verdict = ("use with care: " + "; ".join(notes)) if notes else "good"
 
         rows.append({
@@ -214,6 +243,8 @@ def gap_report(df):
             "readings_minor_or_major": int(d["flood_status"].isin(["minor", "major"]).sum()),
             "suspect_readings": int((d["quality_flag"] == "suspect").sum()),
             "impossible_readings": int((d["quality_flag"] == "impossible").sum()),
+            "longest_unchanged_h": flat_h,
+            "longest_unchanged_from": flat["min"] if flat is not None else None,
             "zero_readings_pct": zero_pct, "negative_readings_pct": neg_pct,
             "has_all_thresholds": has_thr, "verdict": verdict,
         })
