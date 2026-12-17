@@ -584,3 +584,6 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1591419,Mee Oya,Galgamuwa,1.02,0.0,2026-12-17 13:01:46.130,4.84,5.94,8.0
 1591473,Mee Oya,Galgamuwa,1.02,0.0,2026-12-17 14:04:18.098,4.84,5.94,8.0
 1591513,Mee Oya,Galgamuwa,1.02,0.0,2026-12-17 15:03:18.801,4.84,5.94,8.0
+1591560,Mee Oya,Galgamuwa,0.99,0.0,2026-12-17 16:05:05.557,4.84,5.94,8.0
+1591590,Mee Oya,Galgamuwa,0.97,0.0,2026-12-17 17:02:45.114,4.84,5.94,8.0
+1591642,Mee Oya,Galgamuwa,0.95,0.0,2026-12-17 18:02:45.892,4.84,5.94,8.0
