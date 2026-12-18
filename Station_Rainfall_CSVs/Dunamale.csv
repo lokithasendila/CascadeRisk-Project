@@ -1109,7 +1109,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1591611,Aththanagalu Oya,Dunamale,1.84,0.0,2026-12-17 17:12:56.554,3.3,4.4,5.5
 1591650,Aththanagalu Oya,Dunamale,1.82,0.0,2026-12-17 18:06:20.022,3.3,4.4,5.5
 1591656,Aththanagalu Oya,Dunamale,1.82,0.0,2026-12-17 18:18:37.022,3.3,4.4,5.5
-1591692,Aththanagalu Oya,Dunamale,2.82,0.0,2026-12-17 19:22:25.986,3.3,4.4,5.5
+1591692,Aththanagalu Oya,Dunamale,1.82,0.0,2026-12-17 19:22:25.986,3.3,4.4,5.5
 1591708,Aththanagalu Oya,Dunamale,1.8,0.0,2026-12-17 20:02:33.490,3.3,4.4,5.5
 1591770,Aththanagalu Oya,Dunamale,1.78,0.0,2026-12-17 21:10:50.101,3.3,4.4,5.5
 1591783,Aththanagalu Oya,Dunamale,1.77,0.0,2026-12-17 22:02:24.396,3.3,4.4,5.5
@@ -1118,3 +1118,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1591907,Aththanagalu Oya,Dunamale,1.65,0.0,2026-12-18 01:04:56.583,3.3,4.4,5.5
 1591945,Aththanagalu Oya,Dunamale,1.56,0.0,2026-12-18 02:18:33.249,3.3,4.4,5.5
 1591946,Aththanagalu Oya,Dunamale,1.56,0.0,2026-12-18 02:18:34.664,3.3,4.4,5.5
+1591963,Aththanagalu Oya,Dunamale,1.44,0.0,2026-12-18 03:02:52.040,3.3,4.4,5.5
+1592021,Aththanagalu Oya,Dunamale,1.33,0.0,2026-12-18 04:12:54.096,3.3,4.4,5.5
+1592044,Aththanagalu Oya,Dunamale,1.31,0.0,2026-12-18 05:05:18.736,3.3,4.4,5.5
+1592090,Aththanagalu Oya,Dunamale,1.26,0.0,2026-12-18 06:08:25.539,3.3,4.4,5.5
