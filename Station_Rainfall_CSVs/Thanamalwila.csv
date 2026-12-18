@@ -1105,3 +1105,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1592739,Kirindi Oya,Thanamalwila,1.04,0.0,2026-12-18 23:01:07.360,4.0,5.0,5.5
 1592770,Kirindi Oya,Thanamalwila,1.04,0.0,2026-12-19 00:01:13.597,4.0,5.0,5.5
 1592812,Kirindi Oya,Thanamalwila,1.04,0.0,2026-12-19 01:01:33.874,4.0,5.0,5.5
+1592839,Kirindi Oya,Thanamalwila,1.04,0.0,2026-12-19 02:01:45.917,4.0,5.0,5.5
+1592871,Kirindi Oya,Thanamalwila,1.03,0.7,2026-12-19 03:01:49.795,4.0,5.0,5.5
+1592916,Kirindi Oya,Thanamalwila,1.03,1.6,2026-12-19 04:02:20.996,4.0,5.0,5.5
+1592947,Kirindi Oya,Thanamalwila,1.03,0.0,2026-12-19 05:01:26.963,4.0,5.0,5.5

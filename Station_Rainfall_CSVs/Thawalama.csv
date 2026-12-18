@@ -1146,3 +1146,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1592755,Gin Ganga,Thawalama,1.52,0.0,2026-12-18 23:04:54.793,4.0,6.0,7.5
 1592789,Gin Ganga,Thawalama,1.52,0.0,2026-12-19 00:04:13.350,4.0,6.0,7.5
 1592824,Gin Ganga,Thawalama,1.51,0.0,2026-12-19 01:04:50.953,4.0,6.0,7.5
+1592855,Gin Ganga,Thawalama,1.51,0.0,2026-12-19 02:04:10.342,4.0,6.0,7.5
+1592883,Gin Ganga,Thawalama,1.5,0.5,2026-12-19 03:03:59.682,4.0,6.0,7.5
+1592924,Gin Ganga,Thawalama,1.51,0.0,2026-12-19 04:05:02.508,4.0,6.0,7.5
+1592965,Gin Ganga,Thawalama,1.52,0.0,2026-12-19 05:06:18.633,4.0,6.0,7.5
