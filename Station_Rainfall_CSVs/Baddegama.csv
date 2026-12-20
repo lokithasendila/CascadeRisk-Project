@@ -1147,3 +1147,6 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1593780,Gin Ganga,Baddegama,1.19,0.0,2026-12-20 02:05:48.366,3.5,4.0,5.0
 1593815,Gin Ganga,Baddegama,1.19,0.0,2026-12-20 03:05:58.798,3.5,4.0,5.0
 1593856,Gin Ganga,Baddegama,1.2,0.0,2026-12-20 04:10:33.598,3.5,4.0,5.0
+1593886,Gin Ganga,Baddegama,1.2,0.75,2026-12-20 05:10:58.421,3.5,4.0,5.0
+1593935,Gin Ganga,Baddegama,1.21,0.0,2026-12-20 06:09:16.568,3.5,4.0,5.0
+1593975,Gin Ganga,Baddegama,1.23,0.0,2026-12-20 07:14:56.737,3.5,4.0,5.0
