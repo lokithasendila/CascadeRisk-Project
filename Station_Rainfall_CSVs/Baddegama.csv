@@ -1227,8 +1227,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1596759,Gin Ganga,Baddegama,1.57,0.0,2026-12-23 08:04:43.867,3.5,4.0,5.0
 1596813,Gin Ganga,Baddegama,1.57,0.0,2026-12-23 09:09:43.215,3.5,4.0,5.0
 1596858,Gin Ganga,Baddegama,1.57,0.0,2026-12-23 10:24:57.951,3.5,4.0,5.0
-1596864,Gin Ganga,Baddegama,1.41,0.0,2026-12-23 11:01:13.735,3.5,4.0,5.0
-1596924,Gin Ganga,Baddegama,1.4,0.0,2026-12-23 12:03:37.999,3.5,4.0,5.0
+1596864,Gin Ganga,Baddegama,1.51,0.0,2026-12-23 11:01:13.735,3.5,4.0,5.0
+1596924,Gin Ganga,Baddegama,1.46,0.0,2026-12-23 12:03:37.999,3.5,4.0,5.0
 1596964,Gin Ganga,Baddegama,1.43,0.0,2026-12-23 13:04:40.599,3.5,4.0,5.0
 1596979,Gin Ganga,Baddegama,1.4,0.0,2026-12-23 14:00:53.877,3.5,4.0,5.0
 1597051,Gin Ganga,Baddegama,1.39,0.0,2026-12-23 15:11:52.029,3.5,4.0,5.0
@@ -1239,3 +1239,8 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1597211,Gin Ganga,Baddegama,1.46,0.0,2026-12-23 19:08:01.707,3.5,4.0,5.0
 1597244,Gin Ganga,Baddegama,1.54,0.0,2026-12-23 20:08:01.517,3.5,4.0,5.0
 1597287,Gin Ganga,Baddegama,1.62,0.0,2026-12-23 21:08:13.160,3.5,4.0,5.0
+1597324,Gin Ganga,Baddegama,1.67,0.0,2026-12-23 22:06:09.631,3.5,4.0,5.0
+1597362,Gin Ganga,Baddegama,1.71,0.0,2026-12-23 23:09:15.574,3.5,4.0,5.0
+1597401,Gin Ganga,Baddegama,1.74,0.0,2026-12-24 00:07:41.525,3.5,4.0,5.0
+1597424,Gin Ganga,Baddegama,1.74,0.0,2026-12-24 01:06:43.656,3.5,4.0,5.0
+1597459,Gin Ganga,Baddegama,1.74,0.0,2026-12-24 02:04:07.685,3.5,4.0,5.0
