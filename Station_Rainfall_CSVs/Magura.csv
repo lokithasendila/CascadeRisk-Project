@@ -1247,3 +1247,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1598196,Kalu Ganga,Magura,1.96,0.0,2026-12-24 21:02:16.622,4.0,6.0,7.5
 1598243,Kalu Ganga,Magura,2.02,0.0,2026-12-24 22:04:24.536,4.0,6.0,7.5
 1598282,Kalu Ganga,Magura,2.11,0.0,2026-12-24 23:09:50.474,4.0,6.0,7.5
+1598296,Kalu Ganga,Magura,2.16,0.0,2026-12-25 00:02:01.873,4.0,6.0,7.5
+1598346,Kalu Ganga,Magura,2.21,0.0,2026-12-25 01:05:43.853,4.0,6.0,7.5
+1598384,Kalu Ganga,Magura,2.27,0.0,2026-12-25 02:46:58.219,4.0,6.0,7.5
+1598401,Kalu Ganga,Magura,2.31,0.0,2026-12-25 03:04:15.351,4.0,6.0,7.5
