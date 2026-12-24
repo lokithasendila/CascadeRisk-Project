@@ -1263,3 +1263,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1597340,Kirindi Oya,Kuda Oya,1.4,0.0,2026-12-23 23:01:58.288,6.9,8.4,8.8
 1597374,Kirindi Oya,Kuda Oya,1.4,0.0,2026-12-24 00:01:44.666,6.9,8.4,8.8
 1597445,Kirindi Oya,Kuda Oya,1.41,0.0,2026-12-24 02:01:11.906,6.9,8.4,8.8
+1597511,Kirindi Oya,Kuda Oya,1.41,0.0,2026-12-24 04:01:13.813,6.9,8.4,8.8
+1597548,Kirindi Oya,Kuda Oya,1.41,0.6,2026-12-24 05:01:16.623,6.9,8.4,8.8
+1597582,Kirindi Oya,Kuda Oya,1.41,1.7,2026-12-24 06:01:26.530,6.9,8.4,8.8
+1597634,Kirindi Oya,Kuda Oya,1.41,0.0,2026-12-24 07:02:52.122,6.9,8.4,8.8
