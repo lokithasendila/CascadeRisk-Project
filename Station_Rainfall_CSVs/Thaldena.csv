@@ -1275,3 +1275,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1598410,Mahaweli Ganga,Thaldena,0.72,1.0,2026-12-25 03:07:46.773,3.0,4.0,5.0
 1598411,Mahaweli Ganga,Thaldena,0.73,0.6,2026-12-25 03:07:48.134,3.0,4.0,5.0
 1598448,Mahaweli Ganga,Thaldena,0.75,4.1,2026-12-25 04:08:35.749,3.0,4.0,5.0
+1598488,Mahaweli Ganga,Thaldena,1.0,10.6,2026-12-25 05:06:51.433,3.0,4.0,5.0
+1598519,Mahaweli Ganga,Thaldena,1.4,17.8,2026-12-25 06:04:27.672,3.0,4.0,5.0
+1598565,Mahaweli Ganga,Thaldena,2.08,1.5,2026-12-25 07:06:09.791,3.0,4.0,5.0
+1598606,Mahaweli Ganga,Thaldena,1.9,0.1,2026-12-25 08:05:16.224,3.0,4.0,5.0
