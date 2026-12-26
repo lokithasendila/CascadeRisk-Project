@@ -1295,3 +1295,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1599241,Nilwala Ganga,Thalgahagoda,0.82,0.0,2026-12-26 01:00:38.791,1.4,1.7,2.8
 1599275,Nilwala Ganga,Thalgahagoda,0.8,0.0,2026-12-26 02:00:56.656,1.4,1.7,2.8
 1599312,Nilwala Ganga,Thalgahagoda,0.87,0.0,2026-12-26 03:02:10.556,1.4,1.7,2.8
+1599372,Nilwala Ganga,Thalgahagoda,0.98,0.0,2026-12-26 04:19:03.824,1.4,1.7,2.8
+1599417,Nilwala Ganga,Thalgahagoda,1.0,0.0,2026-12-26 05:58:22.984,1.4,1.7,2.8
+1599454,Nilwala Ganga,Thalgahagoda,1.08,0.0,2026-12-26 06:16:52.892,1.4,1.7,2.8
+1599460,Nilwala Ganga,Thalgahagoda,1.1,0.0,2026-12-26 07:00:53.149,1.4,1.7,2.8
