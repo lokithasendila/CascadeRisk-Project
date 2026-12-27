@@ -1344,3 +1344,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1600147,Kalu Ganga,Rathnapura,2.12,0.0,2026-12-27 00:02:40.622,5.2,7.5,9.5
 1600177,Kalu Ganga,Rathnapura,2.11,0.0,2026-12-27 01:02:14.893,5.2,7.5,9.5
 1600226,Kalu Ganga,Rathnapura,2.08,0.0,2026-12-27 02:12:14.813,5.2,7.5,9.5
+1600253,Kalu Ganga,Rathnapura,2.05,0.0,2026-12-27 03:04:30.935,5.2,7.5,9.5
+1600293,Kalu Ganga,Rathnapura,2.02,0.0,2026-12-27 04:05:26.480,5.2,7.5,9.5
+1600319,Kalu Ganga,Rathnapura,1.98,0.0,2026-12-27 05:02:41.902,5.2,7.5,9.5
+1600352,Kalu Ganga,Rathnapura,1.93,0.0,2026-12-27 06:01:48.443,5.2,7.5,9.5

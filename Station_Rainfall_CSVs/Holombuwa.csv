@@ -1332,3 +1332,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1600152,Kelani Ganga,Holombuwa,0.52,0.0,2026-12-27 00:03:14.431,3.0,4.0,6.0
 1600172,Kelani Ganga,Holombuwa,0.52,0.0,2026-12-27 01:01:08.869,3.0,4.0,6.0
 1600221,Kelani Ganga,Holombuwa,0.52,0.0,2026-12-27 02:05:51.741,3.0,4.0,6.0
+1600262,Kelani Ganga,Holombuwa,0.52,0.0,2026-12-27 03:06:51.141,3.0,4.0,6.0
+1600296,Kelani Ganga,Holombuwa,0.51,0.0,2026-12-27 04:06:35.343,3.0,4.0,6.0
+1600334,Kelani Ganga,Holombuwa,0.5,0.0,2026-12-27 05:10:18.846,3.0,4.0,6.0
+1600345,Kelani Ganga,Holombuwa,0.5,0.0,2026-12-27 06:00:51.409,3.0,4.0,6.0
