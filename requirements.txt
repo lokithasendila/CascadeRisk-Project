@@ -1,4 +1,6 @@
 #add your packages that you install here
 requests==2.32.4
 pandas==2.2.2
-psycopg[binary]==3.2.3
+psycopg[binary]==3.2
+geopandas>=1.0
+pyogrio>=0.9
