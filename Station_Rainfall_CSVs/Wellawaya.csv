@@ -1449,3 +1449,6 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1603840,Kirindi Oya,Wellawaya,1.49,0.0,2026-12-31 00:11:06.442,4.4,5.4,5.9
 1603869,Kirindi Oya,Wellawaya,1.48,0.0,2026-12-31 01:07:03.328,4.4,5.4,5.9
 1603893,Kirindi Oya,Wellawaya,1.48,0.0,2026-12-31 02:03:44.108,4.4,5.4,5.9
+1603925,Kirindi Oya,Wellawaya,1.48,0.0,2026-12-31 03:04:18.632,4.4,5.4,5.9
+1603993,Kirindi Oya,Wellawaya,1.46,0.0,2026-12-31 05:04:14.051,4.4,5.4,5.9
+1604032,Kirindi Oya,Wellawaya,1.41,0.0,2026-12-31 06:03:06.192,4.4,5.4,5.9
