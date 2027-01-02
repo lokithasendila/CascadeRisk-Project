@@ -1491,3 +1491,7 @@ objectid,basin,gauge,water_level,rain_fall,Observation_Time,alertpull,minorpull,
 1605731,Maha Oya,Giriulla,1.09,0.0,2027-01-02 02:02:44.986,5.5,6.5,7.5
 1605751,Maha Oya,Giriulla,1.09,0.0,2027-01-02 02:29:10.039,5.5,6.5,7.5
 1605766,Maha Oya,Giriulla,1.09,0.0,2027-01-02 03:02:58.391,5.5,6.5,7.5
+1605802,Maha Oya,Giriulla,1.08,0.0,2027-01-02 04:04:22.909,5.5,6.5,7.5
+1605837,Maha Oya,Giriulla,1.08,0.0,2027-01-02 05:04:27.341,5.5,6.5,7.5
+1605883,Maha Oya,Giriulla,1.07,0.0,2027-01-02 06:04:53.865,5.5,6.5,7.5
+1605951,Maha Oya,Giriulla,1.07,0.0,2027-01-02 08:02:00.317,5.5,6.5,7.5
